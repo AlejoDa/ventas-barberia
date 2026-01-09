@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { supabase } from "@/lib/supabaseClient";
+import { supabase } from "@/lib/supabase/Client";
 
 type PO = { id: string; status: string; created_at: string; received_at: string | null; supplier: string | null };
 type POItem = {
